@@ -1,13 +1,13 @@
 Your data is your own.
 
-As far as I know, this Chrome extension doesn't have access to your data.
+The Fieldglass Helper Chrome extension requires access to the data on your timesheet web pages _only_ to fill in your hours when you use the shortcut buttons.
 
+I don't do anything else with your data.
 I don't see it. I don't take it. I don't sell it on or make it available to anyone else in any way.
-I don't even have any Google Analytics on this extension at the moment (although I may add this in the future to help me better understand how it's used and to help me prioritise any future improvements).
 
-If you know differently, or if I've missed something then please get in touch to let me know.
+All of the source code is available in this GitHub repo so you (or a friend) can verify all of this. Alternatively, you could view the source code in your browser extensions folder.
 
-The code is all open on here so you're free to verify whether this is correct.
+I may add Google Analytics in the future, but this would only be to collect anonymised information to help me prioritise any future improvements.
 
 Thanks.
 
